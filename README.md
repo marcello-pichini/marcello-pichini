@@ -18,6 +18,8 @@ My work connects crypto-asset benchmarks and reliable market data with product s
 ### Selected work
 
 - **AI Science Tracker:** an open catalog of **5,579 source-linked scientific discoveries enabled by AI** across 12 fields since 2020, with evidence levels, model-family profiles, and a public API. Its [Global Vulnerability Dataset](https://aisciencetracker.org/security.html) covers **476,825 records**. Figures as of 5 December 2026. [Site](https://aisciencetracker.org) · [Repository](https://github.com/marcello-pichini/ai-science-tracker)
+
+  Why it exists: AI is speeding up science, and new findings will soon appear faster than anyone can read them. The [manifesto](https://aisciencetracker.org/manifesto.html) explains why each result needs a public, checkable record that points back to its original source.
 - **Crypto benchmarks & market data:** designed a scalable crypto-asset benchmark at CheckSig and built data infrastructure with REST APIs, MongoDB, AWS, and Python.
 - **Index platforms:** led a platform integration at SIX, migrated 100+ indices, and helped scale the portfolio to 300+ indices in production.
 - **AI for financial services:** developed conversational AI, NLP chatbots, and computer-vision proofs of concept at IBM.
