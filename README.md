@@ -44,7 +44,11 @@ I co-founded **./cogita**, a nonprofit making machine learning and generative AI
 
 ### Writing
 
-I share reflections on AI and technology on [Medium](https://medium.com/@marcello.pichini).
+Published articles:
+
+- **MIT Technology Review Korea**, 1 December 2026: [AI-driven science, seen through Korean catalyst research](https://www.technologyreview.kr/%EC%B9%BC%EB%9F%BC-%ED%95%9C%EA%B5%AD%EC%9D%98-%EC%B4%89%EB%A7%A4-%EC%97%B0%EA%B5%AC%EB%A1%9C-%EB%B3%B8-ai-%EA%B3%BC%ED%95%99-%ED%98%81%EC%8B%A0%EC%9D%98-%EA%B0%80%EB%8A%A5%EC%84%B1%EA%B3%BC/) (column in Korean), built from an [AI Science Tracker record](https://aisciencetracker.org/index.html#discovery=2026-05-cbnn-multimetallic-sac).
+
+I also share reflections on AI and technology on my [blog](https://marcello-pichini.github.io/blog/) and on [Medium](https://medium.com/@marcello.pichini).
 
 ### Connect with me
 
