@@ -7,6 +7,7 @@ I'm Marcello Pichini, Associate Director and Senior Product Manager at SIX Group
 
 - Product leader at **SIX Group**, working across **digital assets, AI, and financial data**.
 - I own the roadmap for **300+ indices** across crypto, global, Swiss, and ESG markets.
+- Creator of **Let the AIs Talk**, a podcast where AI models debate each other.
 - Previously a Data Scientist at **IBM** and **CheckSig**, building AI systems, crypto benchmarks, and market-data infrastructure.
 - M.Sc. in **Data Science** and **FinTech**, with a thesis on Transformers for automated question answering.
 - Based in **Zürich, Switzerland**.
