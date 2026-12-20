@@ -1,16 +1,15 @@
 
 # Marcello Pichini
 
-**Digital Assets · AI & Data Product Leadership**
+**Founder & Maintainer, AI Science Tracker · Creator, Let the AIs Talk**
 
-I'm Marcello Pichini, Associate Director and Senior Product Manager at SIX Group in Zürich, Switzerland. My work spans crypto indices, financial market data, and AI products. Explore my [professional portfolio](https://marcello-pichini.github.io/).
+I'm Marcello Pichini, based in Zürich, Switzerland. I build and maintain [AI Science Tracker](https://aisciencetracker.org), an open catalog that traces AI-enabled scientific discoveries to their original sources. I also created **Let the AIs Talk**, a podcast where AI models debate each other. Explore my [professional portfolio](https://marcello-pichini.github.io/).
 
-- Product leader at **SIX Group**, working across **digital assets, AI, and financial data**.
-- I own the roadmap for **300+ indices** across crypto, global, Swiss, and ESG markets.
-- Creator of **Let the AIs Talk**, a podcast where AI models debate each other.
+### Experience
+
+- **SIX Group:** Associate Director and Senior Product Manager (role end: 31 December 2026). Led product work across digital assets, AI, and financial data, including the roadmap for 300+ indices across crypto, global, Swiss, and ESG markets.
 - Previously a Data Scientist at **IBM** and **CheckSig**, building AI systems, crypto benchmarks, and market-data infrastructure.
 - M.Sc. in **Data Science** and **FinTech**, with a thesis on Transformers for automated question answering.
-- Based in **Zürich, Switzerland**.
 
 ### Digital assets & AI
 
